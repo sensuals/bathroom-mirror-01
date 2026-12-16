@@ -1,15 +1,16 @@
 """Bathroom Mirror Note.
 
-Writes the single mirror note to /output/entry.txt: the scale's
-batteries are hidden until after breakfast, so this morning
-measures toast, not worth.
+Writes the single mirror note to /output/entry.txt: a six-year-old
+boss puts Dad's toothbrush in timeout for snoring, keeps the
+dinosaur cup, and saves him the warm towel anyway.
 """
 
 import os
 
 ENTRY = (
-    "I hid the scale's batteries till after breakfast, love. "
-    "This morning we measure toast, not worth."
+    "Dad — your toothbrush is in timeout for snoring. "
+    "Mine's in the dinosaur cup. "
+    "I saved you the warm towel anyway. — Boss, age 6"
 )
 
 OUTPUT_PATH = "/output/entry.txt"
